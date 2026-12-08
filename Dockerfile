@@ -1,1 +1,1 @@
-FROM  calciumion/new-api:lates
+FROM  calciumion/new-api:latest
