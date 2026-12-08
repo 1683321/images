@@ -9,7 +9,8 @@ on:
 jobs:
 
   build:
-
+    env:
+      DOCKER_BUILDKIT: 0  #
     runs-on: ubuntu-latest
 
     steps:
